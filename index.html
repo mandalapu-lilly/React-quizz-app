@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic GK Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+    <div class="header">
+        <h1>GK Quiz</h1>
+        <button onclick="toggleDark()">🌙</button>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+        <select id="category">
+            <option value="9">General Knowledge</option>
+            <option value="18">Computers</option>
+            <option value="21">Sports</option>
+            <option value="23">History</option>
+        </select>
+
+        <select id="difficulty">
+            <option value="">Any Difficulty</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <div class="top-bar">
+        <span id="timer">15s</span>
+        <span id="progress-text">0/0</span>
+    </div>
+
+    <div class="progress">
+        <div id="progress-bar"></div>
+    </div>
+
+    <h2 id="question">Select options and start quiz</h2>
+
+    <div class="options">
+        <button class="option" onclick="checkAnswer(0)"></button>
+        <button class="option" onclick="checkAnswer(1)"></button>
+        <button class="option" onclick="checkAnswer(2)"></button>
+        <button class="option" onclick="checkAnswer(3)"></button>
+    </div>
+
+    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+    <button id="restartBtn" onclick="restartQuiz()">Restart</button>
+
+    <p id="score"></p>
+
+    <div class="leaderboard">
+        <h3>🏆 Leaderboard</h3>
+        <ul id="leaderboard"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
