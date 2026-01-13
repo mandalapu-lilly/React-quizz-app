@@ -19,17 +19,6 @@ A dynamic and responsive quiz application built using **React** and **JavaScript
 - HTML5
 - CSS3
 - Open Trivia Database API
-📸 Screenshots
-
-🏠 Home Screen
-![Home Screen](screenshots/home.png)
-
-❓ Quiz Question
-![Quiz Question](screenshots/question.png)
-
-🏁 Result Screen
-![Result Screen](screenshots/result.png)
-
 
  ⚙️ How to Run the Project Locally
 
